@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.7
+- 新增 `market/index.json` 插件市场索引（格式 1），可添加到 DSH 的 Discover 索引源，安装来源为 git 固定提交，不依赖 npm。
+
 ## 0.1.6
 - 新增 `market/index.json` 插件市场索引（格式 1），可通过 jsDelivr 添加到 DSH 的 Discover 索引源，安装来源为 git 固定提交，不依赖 npm。
 - 补充对原作者的署名：README 顶部标注 dsh-zh-layer 作者 Lin-AxiomSight 与 dsh-capability-catalog 作者 kirkchinese；package.json 增加 contributors；新增 THIRD_PARTY_NOTICES.md 列明沿用范围与完整 MIT 声明。

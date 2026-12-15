@@ -1,6 +1,6 @@
 {
   "name": "dsh-auto-zh-labels",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "private": false,
   "type": "module",
   "description": "DSH 自动中文标签：给新装的插件和技能自动起简短中文名。基于 dsh-zh-layer（作者 Lin-AxiomSight）改写。",

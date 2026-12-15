@@ -22,6 +22,30 @@
 - 内置 34 个常用技能的中文短名（沿用之前的手动标签），新条目用默认模型自动起名。
 - 手动改过的名字会锁定，自动流程不覆盖。
 
+## 安装
+
+### 从 GitHub 安装（推荐，已发布）
+
+```bash
+dsh plugin --profile web add github:77qizexin777/dsh-auto-zh-labels
+```
+
+### 下载发布包安装
+
+从 [Releases](https://github.com/77qizexin777/dsh-auto-zh-labels/releases) 下载 `dsh-auto-zh-labels-0.1.6.tgz`，然后：
+
+```bash
+dsh plugin --profile web add ./dsh-auto-zh-labels-0.1.6.tgz
+```
+
+### 从 npm 安装（尚未发布）
+
+包已备好但还没推到 npm，发布后可用：
+
+```bash
+dsh plugin --profile web add dsh-auto-zh-labels
+```
+
 ## 安装（本地开发）
 
 把本目录放到 profile 的 node_modules（或建 junction），再在 profile 的 package.json 里加上：
@@ -38,12 +62,6 @@
 ```
 
 改完重启 DSH，或让 DSH 重新加载插件。进入「设置 → 中文标签」可以看到开关、扫描按钮和中文名编辑器。
-
-发布到 npm 后可以直接装：
-
-```bash
-dsh plugin --profile web add dsh-auto-zh-labels
-```
 
 ## 配置
 

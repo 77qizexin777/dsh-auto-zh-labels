@@ -45,12 +45,12 @@
       },
       "versions": [
         {
-          "version": "0.1.6",
-          "publishTimestamp": 1797332371,
+          "version": "0.1.7",
+          "publishTimestamp": 1797332496,
           "source": {
             "type": "git",
             "url": "https://github.com/77qizexin777/dsh-auto-zh-labels.git",
-            "commit": "74ec886c0039405b532d74192c44ec7df9c49ae0"
+            "commit": "7cb1dc5eb20b7dc391d6c7f6b5516f5924a3068d"
           },
           "engines": {
             "dsh": ">=0.2.0-rc.1"

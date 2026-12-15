@@ -1,0 +1,73 @@
+{
+  "name": "dsh-auto-zh-labels",
+  "version": "0.1.6",
+  "private": false,
+  "type": "module",
+  "description": "DSH 自动中文标签：给新装的插件和技能自动起简短中文名。基于 dsh-zh-layer（作者 Lin-AxiomSight）改写。",
+  "license": "MIT",
+  "author": "77qizexin777",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "seed-labels.json",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "DEVELOPMENT.md",
+    "CHANGELOG.md",
+    "PUBLISH.md",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "localization",
+    "chinese",
+    "i18n",
+    "skill",
+    "translation"
+  ],
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "slots"
+      ]
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/77qizexin777/dsh-auto-zh-labels.git"
+  },
+  "homepage": "https://github.com/77qizexin777/dsh-auto-zh-labels#readme",
+  "bugs": {
+    "url": "https://github.com/77qizexin777/dsh-auto-zh-labels/issues"
+  },
+  "contributors": [
+    {
+      "name": "Lin-AxiomSight",
+      "url": "https://github.com/Lin-AxiomSight",
+      "comment": "dsh-zh-layer（本项目在其基础上改写）"
+    },
+    {
+      "name": "kirkchinese",
+      "url": "https://github.com/kirkchinese",
+      "comment": "@kirkchinese/dsh-capability-catalog（界面注入目标）"
+    }
+  ]
+}

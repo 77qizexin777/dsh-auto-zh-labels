@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "skills": {
+    "adversarial-review-loop": {
+      "title": "反方挑错复盘"
+    },
+    "ai-actor-expression-director": {
+      "title": "演员微表情导演"
+    },
+    "ai-camera-shots": {
+      "title": "AI 镜头分镜"
+    },
+    "android-paidwall-mitm": {
+      "title": "安卓解锁付费墙"
+    },
+    "browser-skill": {
+      "title": "操控浏览器"
+    },
+    "character-design": {
+      "title": "角色设定"
+    },
+    "character-image-prompt": {
+      "title": "角色图提示词"
+    },
+    "character-sheet-9zone": {
+      "title": "角色九区设定板"
+    },
+    "chat-human-voice": {
+      "title": "聊天说人话"
+    },
+    "chat-opener": {
+      "title": "聊天开场白"
+    },
+    "chinese-novelist": {
+      "title": "写中文小说"
+    },
+    "claude-reflection": {
+      "title": "做错后复盘"
+    },
+    "cinematic-composition": {
+      "title": "电影级构图"
+    },
+    "deep-research": {
+      "title": "多源深度调研"
+    },
+    "desktop-control": {
+      "title": "电脑桌面操作"
+    },
+    "diagnose-windows-sandbox-acl": {
+      "title": "Windows 权限报错诊断"
+    },
+    "doc-photo-retouch": {
+      "title": "文档照片去痕"
+    },
+    "execute-first": {
+      "title": "直接开干准则"
+    },
+    "fight-scene-director": {
+      "title": "打戏分镜导演"
+    },
+    "film-cinematography-master": {
+      "title": "电影运镜技巧"
+    },
+    "fish-sense": {
+      "title": "文风该不该留"
+    },
+    "h3-combat-impact": {
+      "title": "H3 战斗冲击力"
+    },
+    "humanizer-zh": {
+      "title": "中文去AI味"
+    },
+    "i18n-resource-pack": {
+      "title": "多语言资源包"
+    },
+    "memory-config": {
+      "title": "记忆库配置"
+    },
+    "memory-recall": {
+      "title": "回忆以前的事"
+    },
+    "memory-to-skill": {
+      "title": "经验做成技能"
+    },
+    "phone-control": {
+      "title": "操控安卓手机"
+    },
+    "produce-long-form-novel": {
+      "title": "写长篇小说"
+    },
+    "real-acting-dialogue": {
+      "title": "真实感对白表演"
+    },
+    "sign-page-into-pdf": {
+      "title": "签字页换进PDF"
+    },
+    "task-spec": {
+      "title": "先定任务规格"
+    },
+    "vibe-noveling": {
+      "title": "本地网文创作"
+    },
+    "xuanhuan-combat-director": {
+      "title": "玄幻打戏导演"
+    }
+  },
+  "plugins": {
+    "dsh-auto-zh-labels": {
+      "title": "自动中文名",
+      "oneLine": "给新增技能和插件自动起中文短名"
+    }
+  }
+}

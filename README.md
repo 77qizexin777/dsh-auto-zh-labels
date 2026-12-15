@@ -38,6 +38,19 @@ dsh plugin --profile web add github:77qizexin777/dsh-auto-zh-labels
 dsh plugin --profile web add ./dsh-auto-zh-labels-0.1.6.tgz
 ```
 
+### 从插件市场安装（推荐，无需代理）
+
+在 DSH 里：**插件 → Discover → 添加索引源**，粘贴这个地址：
+
+```
+https://gcore.jsdelivr.net/gh/77qizexin777/dsh-auto-zh-labels@main/market/index.json
+```
+
+然后搜索「自动中文标签」安装即可。装上后重启 DSH 或用插件页的重新加载。
+
+> 这个地址走 jsDelivr 的 gcore 节点。走代理的环境也可以换成
+> `https://raw.githubusercontent.com/77qizexin777/dsh-auto-zh-labels/main/market/index.json`。
+
 ### 从 npm 安装（尚未发布）
 
 包已备好但还没推到 npm，发布后可用：

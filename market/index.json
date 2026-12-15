@@ -1,0 +1,62 @@
+{
+  "format": 1,
+  "title": {
+    "zh": "自动中文标签",
+    "en": "Auto Chinese Labels"
+  },
+  "description": {
+    "zh": "给 DSH 新装的插件和技能自动生成中文短名与一句话说明，显示在能力目录和插件列表里；只改显示层，不动调用名。",
+    "en": "Automatically names newly installed DSH plugins and skills in Chinese, shown in the capability catalog and plugin list. Display layer only; invocation names stay unchanged."
+  },
+  "metadata": {
+    "categories": {},
+    "labels": {},
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-auto-zh-labels",
+      "title": {
+        "zh": "自动中文标签",
+        "en": "Auto Chinese Labels"
+      },
+      "description": {
+        "zh": "定期扫描新装的插件与新加的技能，用默认模型生成中文短名和一句话说明；能力目录弹窗悬停显示中文总结与英文原名；描述变化会自动重新命名，手动改过的锁定不覆盖。",
+        "en": "Scans newly installed plugins and skills, generates short Chinese names and one-line notes with your default model, and shows a Chinese summary plus the English original on hover in the capability dialog. Description changes trigger a rename; manual edits stay locked."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMGIxMjIwIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzEyMzA0MCIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0idXJsKCNnKSIvPgogIDx0ZXh0IHg9IjY0IiB5PSI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik1pY3Jvc29mdCBZYUhlaSwgUGluZ0ZhbmcgU0MsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMzZWU2ZDAiPuS4rTwvdGV4dD4KICA8cmVjdCB4PSI0MCIgeT0iOTIiIHdpZHRoPSI0OCIgaGVpZ2h0PSI3IiByeD0iMy41IiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjkiLz4KICA8cmVjdCB4PSI1MiIgeT0iMTA0IiB3aWR0aD0iMjQiIGhlaWdodD0iNiIgcng9IjMiIGZpbGw9IiMzZWU2ZDAiIG9wYWNpdHk9IjAuNjUiLz4KPC9zdmc+",
+      "author": "77qizexin777",
+      "homepage": "https://github.com/77qizexin777/dsh-auto-zh-labels",
+      "repository": {
+        "url": "https://github.com/77qizexin777/dsh-auto-zh-labels"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "localization",
+          "chinese",
+          "i18n",
+          "skill"
+        ],
+        "categories": [],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.6",
+          "publishTimestamp": 1797332371,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/77qizexin777/dsh-auto-zh-labels.git",
+            "commit": "74ec886c0039405b532d74192c44ec7df9c49ae0"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 # Changelog
 
 ## 0.1.6
+- 新增 `market/index.json` 插件市场索引（格式 1），可通过 jsDelivr 添加到 DSH 的 Discover 索引源，安装来源为 git 固定提交，不依赖 npm。
 - 补充对原作者的署名：README 顶部标注 dsh-zh-layer 作者 Lin-AxiomSight 与 dsh-capability-catalog 作者 kirkchinese；package.json 增加 contributors；新增 THIRD_PARTY_NOTICES.md 列明沿用范围与完整 MIT 声明。
 - 描述变化检测：技能或插件的英文描述改了，中文名和一句话说明会按新功能重新生成，不再留旧名字（手动改过的仍不覆盖）。
 - 写入失败不再静默：标签文件或设置文件写不进去时会明确报错，设置页显示「写入失败」，保存操作返回失败而不是假装成功。

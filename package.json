@@ -23,7 +23,8 @@
     "DEVELOPMENT.md",
     "CHANGELOG.md",
     "PUBLISH.md",
-    "THIRD_PARTY_NOTICES.md"
+    "THIRD_PARTY_NOTICES.md",
+    "market"
   ],
   "keywords": [
     "dsh",
